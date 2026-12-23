@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Harshitha M R · Software Engineer</title>
+<meta name="description" content="Harshitha M R, software engineer in Bengaluru. Full-stack web applications (PHP, Laravel, MySQL, JavaScript) and Zabbix-based network monitoring.">
+<meta property="og:title" content="Harshitha M R · Software Engineer">
+<meta property="og:description" content="Full-stack web applications and network monitoring (Zabbix).">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%2300c6ff'/%3E%3Cstop offset='1' stop-color='%23ff4d6d'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='100' height='100' rx='24' fill='url(%23g)'/%3E%3Ctext x='50' y='66' font-size='52' font-family='Arial' font-weight='700' text-anchor='middle' fill='white'%3EH%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="progress" id="progress"></div>
+<div class="glow" id="glow"></div>
+<div class="blobs" aria-hidden="true"><span></span><span></span><span></span></div>
+
+<header class="nav" id="nav">
+  <a class="brand" href="#top"><span class="logo">H</span> Harshitha</a>
+  <nav id="menu">
+    <a href="#projects">Projects</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+    <a href="Harshitha_M_R_Resume.pdf" class="pill" target="_blank" rel="noopener">Resume PDF</a>
+  </nav>
+  <button class="icon-btn" id="theme" aria-label="Toggle light/dark theme">◐</button>
+  <button class="icon-btn burger" id="burger" aria-label="Open menu">☰</button>
+</header>
+
+<main id="top">
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-text reveal">
+      <p class="eyebrow"><span class="dot"></span> Bengaluru, India · Open to opportunities</p>
+      <h1>Harshitha M R</h1>
+      <p class="role grad">Software Engineer · Full-Stack Web &amp; Network Monitoring</p>
+      <p class="lead">I build web applications and API integrations from database to UI, and customise Zabbix-based monitoring systems that keep networks visible.</p>
+      <div class="cta">
+        <a class="btn primary" href="#projects">View Projects →</a>
+        <a class="btn ghost" href="Harshitha_M_R_Resume.pdf" download>⬇ Download Resume</a>
+      </div>
+    </div>
+    <div class="hero-card reveal">
+      <div class="code">
+        <div class="bar"><i></i><i></i><i></i><span>harshitha.js</span></div>
+<pre><span class="c">// who am I?</span>
+<span class="k">const</span> <span class="v">harshitha</span> = {
+  role: <span class="s">"Software Engineer"</span>,
+  experience: <span class="s">"4+ years"</span>,
+  stack: [<span class="s">"PHP"</span>, <span class="s">"Laravel"</span>,
+          <span class="s">"MySQL"</span>, <span class="s">"JavaScript"</span>],
+  monitoring: <span class="s">"Zabbix NMS"</span>,
+  city: <span class="s">"Bengaluru"</span>,
+};</pre>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURED PROJECTS -->
+  <section id="projects">
+    <h2 class="reveal">Featured Projects</h2>
+    <div class="grid">
+
+      <article class="card reveal" style="--a:#11998e;--b:#38ef7d">
+        <div class="thumb"><span class="mock"><i></i><i></i><i></i></span><b>NMS</b></div>
+        <h3>Network Management System</h3>
+        <p><strong>Problem:</strong> A Zabbix-based monitoring system needed role-based control, better reporting and easier troubleshooting.</p>
+        <p><strong>Solution:</strong> Customised it with host and user-group access restrictions, time-based problem analysis, PDF export of problem and SLA reports, and a conversational AI assistant for device and network-health queries.</p>
+        <p class="tags"><span>Zabbix</span><span>PHP</span><span>MySQL</span><span>AI</span></p>
+        <button class="more" data-modal="m-nms">Key features →</button>
+      </article>
+
+      <article class="card reveal" style="--a:#00b09b;--b:#96c93d">
+        <div class="thumb"><span class="mock phone"></span><b>Android</b></div>
+        <h3>NMS Mobile App</h3>
+        <p><strong>Problem:</strong> Engineers needed to check network health and respond to alerts away from a desktop.</p>
+        <p><strong>Solution:</strong> Built an Android app on the Zabbix API showing problems, events, triggers and item history graphs, with event acknowledgment workflows.</p>
+        <p class="tags"><span>Java</span><span>Android</span><span>Zabbix API</span></p>
+        <button class="more" data-modal="m-app">Key features →</button>
+      </article>
+
+      <article class="card reveal" style="--a:#00c6ff;--b:#0072ff">
+        <div class="thumb"><span class="mock"><i></i><i></i><i></i></span><b>MRO-TEK</b></div>
+        <h3>MRO-TEK Corporate Website</h3>
+        <p><strong>Problem:</strong> The company needed an up-to-date, responsive public website that is easy to keep current.</p>
+        <p><strong>Solution:</strong> Developed and maintain the official site: frontend and backend features, responsive UI and ongoing content updates.</p>
+        <p class="tags"><span>PHP</span><span>MySQL</span><span>JavaScript</span><span>jQuery</span></p>
+        <a href="https://www.mro-tek.com" target="_blank" rel="noopener">Live site ↗</a>
+      </article>
+
+      <article class="card reveal" style="--a:#4776e6;--b:#8e54e9">
+        <div class="thumb"><span class="mock"><i></i><i></i><i></i></span><b>Sharepage</b></div>
+        <h3>The Sharepage Platforms</h3>
+        <p><strong>Problem:</strong> A multi-service platform (real estate, jobs, e-commerce) and a dating platform needed new features and reliable APIs.</p>
+        <p><strong>Solution:</strong> Built and maintained features in Laravel and PHP with responsive UI components, REST API integration and issue resolution.</p>
+        <p class="tags"><span>PHP</span><span>Laravel</span><span>MySQL</span><span>REST APIs</span></p>
+        <a href="https://thesharepagedating.com/" target="_blank" rel="noopener">Live site ↗</a>
+      </article>
+
+    </div>
+    <p class="more-note reveal">Also built: <a href="https://destinique.org/" target="_blank" rel="noopener">Destinique ↗</a>, a luxury vacation booking platform (Angular, Bootstrap, PHP).</p>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <h2 class="reveal">About &amp; Core Stack</h2>
+    <div class="about">
+      <div class="reveal">
+        <p class="bio">I'm a software engineer with 4+ years of experience building and maintaining web applications and network monitoring tools. I enjoy practical problems: making data easy to see, workflows easy to follow, and systems easy to keep running. Right now I'm extending an NMS with AI-assisted features.</p>
+        <div class="snap">
+          <div><b>Software Engineer</b> @ MRO-TEK Networks <span>Nov 2024 – Present</span></div>
+          <div><b>Associate Software Engineer</b> @ Komban's Tech <span>2022 – 2024</span></div>
+        </div>
+      </div>
+      <div class="stack reveal">
+        <div><h3>Frontend</h3><ul class="chips"><li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>jQuery</li><li>Bootstrap</li><li>Angular</li></ul></div>
+        <div><h3>Backend &amp; Databases</h3><ul class="chips"><li>PHP</li><li>Laravel</li><li>Java</li><li>REST APIs</li><li>MySQL</li><li>PostgreSQL</li></ul></div>
+        <div><h3>Monitoring</h3><ul class="chips"><li>Zabbix</li><li>Zabbix API</li><li>NMS Customization</li></ul></div>
+        <div><h3>Tools &amp; Deployment</h3><ul class="chips"><li>Git &amp; GitHub</li><li>Postman</li><li>Jira</li><li>Ubuntu</li><li>cPanel</li><li>VS Code</li></ul></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="contact reveal">
+      <h2>Let's work together</h2>
+      <p>The easiest way to reach me is email.</p>
+      <div class="mail">
+        <a class="btn primary big" href="mailto:harshumr.mr@gmail.com">✉ harshumr.mr@gmail.com</a>
+        <button class="btn ghost big" id="copy">Copy email</button>
+      </div>
+      <p class="links">
+        <a class="btn ghost" href="https://github.com/mharshithar" target="_blank" rel="noopener">GitHub ↗</a>
+        <a class="btn ghost" href="https://www.linkedin.com/in/harshitha-m-r1" target="_blank" rel="noopener">LinkedIn ↗</a>
+      </p>
+      <p class="city">📍 Bengaluru, India</p>
+    </div>
+  </section>
+</main>
+
+<footer>© <span id="y"></span> Harshitha M R</footer>
+<button class="totop" id="totop" aria-label="Back to top">↑</button>
+<div class="toast" id="toast">Email copied ✓</div>
+
+<dialog id="m-nms"><h3>Network Management System: key features</h3>
+  <ul><li>Host-based access restrictions</li><li>User and host group restrictions</li><li>Time-based problem analysis</li><li>PDF export for problem reports and SLA reports</li><li>Backend enhancements in PHP and MySQL</li><li>Conversational AI for device information, network health and troubleshooting queries</li></ul>
+  <p class="note">Company internal system, so there is no public demo.</p><button class="btn primary close">Close</button></dialog>
+<dialog id="m-app"><h3>NMS Mobile App: key features</h3>
+  <ul><li>Real-time problem monitoring</li><li>Events and triggers</li><li>Item history graphs</li><li>Event acknowledgment workflow</li><li>Built on the Zabbix API</li></ul>
+  <p class="note">Company internal app, so there is no public demo.</p><button class="btn primary close">Close</button></dialog>
+
+<script src="script.js"></script>
+</body>
+</html>
